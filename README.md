@@ -10,7 +10,7 @@ To use these shaders, ensure you have [GLPaper](https://github.com/vi70x3/glpape
 glpaper <output-name> <shader-name>.glsl
 ```
 
-You can find your output name using the command corresponding to your Wayland compositor:
+You can find more shaders at [GLSL Sandbox](https://glslsandbox.com/).
 
 - **Hyprland:**
   ```bash
